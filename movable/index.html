@@ -180,7 +180,7 @@
       <div class="wrap">
         <p class="brand">MOVABLE! · GROOVY DROP</p>
         <h1>개인정보처리방침</h1>
-        <p class="meta">무버블! · Android · 개정 후보 (게시일 확정 전)</p>
+        <p class="meta">무버블! · Android · 개정 후보 · 신규 업데이트 검증 및 게시 승인 전</p>
       </div>
     </header>
     <main class="wrap"><p><a href="#policy">한국어</a> · <a href="#english" lang="en">English</a></p>
@@ -193,6 +193,7 @@
             <a href="#section-3">3. 광고 SDK가 처리할 수 있는 정보와 목적</a>
           </li>
           <li><a href="#section-4">4. UMP 동의 관리와 선택권</a></li>
+          <li><a href="#section-update">자동 업데이트 안내</a></li>
           <li><a href="#section-5">5. Google 및 제3자 제공·처리</a></li>
           <li><a href="#section-6">6. 점수 공유</a></li>
           <li><a href="#section-7">7. 보관과 삭제</a></li>
@@ -206,7 +207,7 @@
         <p>
           GROOVY DROP은 MOVABLE! (무버블!) 이용자의 개인정보를 존중합니다. 이
           방침은 현재 확인한 Android 앱의 기능과 Google 광고·동의 SDK 구성을
-          기준으로 개인정보 처리 내용을 설명합니다.
+          기준으로 개인정보 처리 내용을 설명합니다. 현재 배포 중인 1.8.4와 준비 중인 업데이트를 구분하며, 업데이트 전용 기능은 해당 버전 설치 이후에만 적용됩니다.
         </p>
         <h2 id="section-1">1. 앱과 문의처</h2>
         <ul>
@@ -219,7 +220,7 @@
               >groovydrop.dev@gmail.com</a
             >
           </li>
-          <li>개정 후보: 2026년 12월 6일 · 시행일 미확정</li>
+          <li>개정 후보: 2026년 12월 7일 · 시행일 미확정</li>
         </ul>
         <p>
           앱은 Capacitor 기반 Android 블록 퍼즐 게임입니다. 자체 회원가입,
@@ -247,7 +248,7 @@
         </p>
         <h2 id="section-3">3. 광고 SDK가 처리할 수 있는 정보와 목적</h2>
         <p>
-          앱에는 Google Mobile Ads SDK 24.7.0이 포함되어 있으며 하단 배너, 전면
+          현재 배포된 1.8.4에는 Google Mobile Ads SDK 24.7.0이 포함되어 있습니다. 준비 중인 업데이트는 25.5.0을 대상으로 합니다. 광고 SDK는 하단 배너, 전면
           광고 및 사용자가 선택하여 시청하는 이어하기 보상형 광고에 사용됩니다.
           정식 출시 앱은 운영 광고 ID를 사용하며 개발 및 QA 빌드는 Google 공식 테스트 광고 ID를 사용합니다. 테스트 광고나 광고 미표시가 모든 SDK 통신·데이터 처리의
           부재를 의미하지는 않습니다.
@@ -280,12 +281,11 @@
           <a
             href="https://developers.google.com/admob/android/privacy/play-data-disclosure"
             >Google Mobile Ads 데이터 공개 안내</a
-          >. 이 공식 페이지는 최신 SDK를 설명하므로 고정 버전의 모든 세부 동작에
-          대한 별도 보증으로 해석하지 않습니다.
+          >. 이 공식 페이지는 25.5.0의 기본 처리 내용을 설명합니다. 이전 버전의 정확한 처리 범위는 이 자료만으로 확정할 수 없습니다.
         </p>
         <h2 id="section-4">4. UMP 동의 관리와 선택권</h2>
         <p>
-          Google User Messaging Platform(UMP) SDK 3.2.0을 사용하여 동의 정보를
+          Google User Messaging Platform(UMP) SDK를 사용하여 동의 정보를
           갱신하고 해당되는 경우 개인정보 동의 양식과 개인정보 옵션을
           제공합니다. 앱은 UMP가 광고 요청을 허용하는 상태인지 확인한 뒤 광고
           SDK를 초기화하고 광고를 요청합니다.
@@ -293,8 +293,7 @@
         <p>
           동의 관리 과정에서는 앱·SDK 버전, 앱 식별 정보, 기기 모델과 Android
           버전, 언어·화면 정보 및 저장된 동의 상태·선택 등 기술정보가 처리될 수
-          있습니다. UMP 3.2.0 자체는 광고 ID를 사용하지 않지만, 별도의 Google
-          Mobile Ads SDK는 광고 ID 등을 처리할 수 있습니다.
+          있습니다. 별도의 Google Mobile Ads SDK는 광고 ID 등을 처리할 수 있습니다. 준비 중인 업데이트는 선택한 연령 구간을 바탕으로 동의 및 광고 보호 신호를 설정합니다.
         </p>
         <p>
           개인정보 옵션이 요구되는 상태에서는 앱 메뉴의 해당 옵션에서 선택을
@@ -315,9 +314,12 @@
             >UMP 동의 관리</a
           >.
         </p>
+        <h2 id="section-update">자동 업데이트 안내 (준비 중인 업데이트)</h2>
+        <p>새 버전 확인 기능은 정식 앱에서 Google Play의 업데이트 API를 사용합니다. Google의 안내에 따르면 업데이트 확인 과정에서 기기 메타데이터, 앱 버전, 설치된 모듈 및 애셋 팩 정보가 처리될 수 있으며, 업데이트 가능 여부와 예상 크기 확인에 사용됩니다. 해당 데이터는 암호화되며 Google은 이 기능에서 제3자에게 데이터를 이전하지 않고 정해진 보관 기간 후 삭제한다고 설명합니다. 앱이 업데이트를 자동 다운로드하거나 설치하지 않으며, 사용자가 업데이트를 선택하면 Google Play 또는 해당 스토어 웹페이지를 엽니다.</p>
+        <p><a href="https://developer.android.com/guide/playcore/in-app-updates">Google Play 업데이트 데이터 안내</a></p>
         <h2 id="section-5">5. Google 및 제3자 제공·처리</h2>
         <p>
-          광고와 동의 기능을 위해 Google 서비스가 사용되며 관련 기술정보가
+          광고, 동의 및 업데이트 확인 기능을 위해 Google 서비스가 사용되며 관련 기술정보가
           Google에 전송될 수 있습니다. 실제 광고 서비스 구성에 따라 Google과
           광고 기술 제공업체가 각자의 역할 및 정책에 따라 정보를 처리할 수
           있습니다. 모든 Google 광고 처리를 단순한 처리 대행으로 단정하거나
@@ -368,7 +370,7 @@
           따라 달라질 수 있습니다.
         </p>
         <p>
-          현재 앱 설정은 Android 백업을 허용합니다. 운영체제·기기·사용자 설정이
+          현재 앱 설정은 Android 백업을 허용합니다. 준비 중인 업데이트에서 선택한 연령 구간은 백업 제외 내부 저장소에 별도로 저장하도록 구현되어 있습니다. 운영체제·기기·사용자 설정이
           지원하는 범위에서 데이터가 백업되거나 기기 이전·재설치 시 복원될 수
           있습니다. 기기 내 데이터 삭제가 백업 사본의 즉시 삭제를 보장하지는
           않으며, 백업의 보관·삭제에는 해당 플랫폼의 정책과 설정이 적용됩니다.
@@ -388,7 +390,7 @@
         <h2 id="section-8">8. 보안</h2>
         <p>
           Google Mobile Ads의 공식 안내는 수집 정보의 전송에 TLS 암호화를
-          사용한다고 설명합니다. 현재 UMP 3.2.0의 동의 요청도 HTTPS를 사용하며,
+          사용한다고 설명합니다. 동의 요청에는 HTTPS가 사용되며,
           앱 자체에는 게임 저장 데이터를 평문으로 업로드하는 기능이 없습니다.
         </p>
         <p>
@@ -404,8 +406,7 @@
         <p>
           13세 이상이라는 기준이 모든 국가에서의 개인정보 처리 동의 가능 연령을
           뜻하지는 않습니다. 국가별 미성년자·보호자 권리와 동의·광고 처리 요건은
-          별도로 검토해야 합니다. 이 방침이 자동 연령 확인이나 보호자 동의
-          기능을 제공한다는 의미는 아닙니다.
+          별도로 검토해야 합니다. 준비 중인 업데이트에서는 연령 구간을 선택하거나 응답하지 않을 수 있으며 메뉴에서 변경할 수 있습니다. 생년월일이나 신분증을 요구하지 않습니다. 선택값은 기기의 백업 제외 저장소에 저장하며, 광고·동의 SDK에는 해당 구간에 따른 보호 신호를 설정합니다. 청소년 및 연령 미확인 이용자에게는 더 엄격한 광고 보호를 적용하며 실제 광고 제공은 동의 상태와 관련 정책에 따릅니다. 이 기능은 신원이나 실제 나이를 검증하거나 보호자 동의를 받는 기능이 아닙니다.
         </p>
         <h2 id="section-10">10. 개인정보 문의와 권리 관련 안내</h2>
         <p>
@@ -437,15 +438,16 @@
             >GitHub 개인정보처리방침</a
           >이 적용됩니다.
         </p>
-      </article><article id="english" lang="en"><p><a href="#policy" lang="ko">한국어</a> · English</p><h1>MOVABLE! Privacy Policy</h1><p>Revision candidate — effective date pending.</p><h2>1. App and contact</h2><p>MOVABLE! (com.groovydrop.movable) is an Android block puzzle provided under the GROOVY DROP developer name. It has no in-app account creation, login or developer-hosted leaderboard. Contact: <a href='mailto:groovydrop.dev@gmail.com'>groovydrop.dev@gmail.com</a>.</p>
+      </article><article id="english" lang="en"><p><a href="#policy" lang="ko">한국어</a> · English</p><h1>MOVABLE! Privacy Policy</h1><p>Revision candidate — 7 December 2026; verification, approval and effective date pending. This draft distinguishes the currently distributed version 1.8.4 from the proposed update.</p><h2>1. App and contact</h2><p>MOVABLE! (com.groovydrop.movable) is an Android block puzzle provided under the GROOVY DROP developer name. It has no in-app account creation, login or developer-hosted leaderboard. Contact: <a href='mailto:groovydrop.dev@gmail.com'>groovydrop.dev@gmail.com</a>.</p>
 <h2>2. Local game data</h2><p>The app stores the board, pieces, scores, combos, Move credits, theme, continuation and reward state, tutorial progress, ad frequency, audio, vibration, handedness and effects settings locally to restore play, maintain preferences and prevent duplicate rewards. It uses WebView localStorage and Android SharedPreferences for reward identifiers; native reward receipts are removed after acknowledged application. Game saves are not uploaded to a developer server or synchronized across accounts.</p>
-<h2>3. Advertising data</h2><p>The production release uses live advertising IDs; development and QA builds use Google test IDs. Google Mobile Ads SDK 24.7.0 serves banners, interstitials and optional rewarded continues. Google may process IP-derived approximate location, app and ad interactions, diagnostics (which may include crash logs), and device or account-related identifiers such as advertising ID and App Set ID for advertising, measurement, analytics, fraud prevention and security. Actual processing depends on SDK, device, consent and partners. The app does not attach the entire game board, scores or settings to ad requests. Interstitials may be preloaded; no displayed ad does not mean no SDK processing. See <a href='https://developers.google.com/admob/android/privacy/play-data-disclosure'>Google's SDK disclosure</a>, which describes the latest version rather than guaranteeing all details of 24.7.0.</p>
-<h2>4. Consent and choices</h2><p>UMP 3.2.0 updates consent information and presents required forms and privacy options. Ad SDK initialization and requests are gated by UMP permission. Consent processing can involve app and SDK identifiers and versions, device model, OS, language, screen information and saved choices. UMP 3.2.0 itself does not use the advertising ID, but Mobile Ads can. When required, Privacy Options is available in the app menu. Refusing or changing choices does not necessarily stop all measurement, security or compliance processing. Android advertising ID controls do not erase all identifiers or previously stored data. See <a href='https://developers.google.com/admob/android/privacy'>UMP information</a> and <a href='https://myadcenter.google.com/'>Google ad choices</a>.</p>
-<h2>5. Third parties and international processing</h2><p>Google and advertising technology providers may process technical data under their own roles and policies. No separate developer analytics server, standalone Firebase Analytics or Crashlytics, or third-party mediation SDK was identified in the reviewed code. Partner settings may differ. Processing may occur outside Korea; exact recipients, legal basis, countries, timing, methods and retention depend on actual contracts and configuration and require confirmation. See <a href='https://policies.google.com/privacy'>Google privacy policy</a> and <a href='https://policies.google.com/technologies/partner-sites'>partner services information</a>.</p>
+<h2>3. Advertising data</h2><p>The production release uses live advertising IDs; development and QA builds use Google test IDs. Version 1.8.4 uses Google Mobile Ads SDK 24.7.0; the proposed update targets 25.5.0. The SDK serves banners, interstitials and optional rewarded continues. Google may process IP-derived approximate location, app and ad interactions, diagnostics (which may include crash logs), and device or account-related identifiers such as advertising ID and App Set ID for advertising, measurement, analytics, fraud prevention and security. Actual processing depends on SDK, device, consent and partners. The app does not attach the entire game board, scores or settings to ad requests. Interstitials may be preloaded; no displayed ad does not mean no SDK processing. See <a href='https://developers.google.com/admob/android/privacy/play-data-disclosure'>Google's SDK disclosure</a>, which describes 25.5.0 rather than establishing all details of 24.7.0.</p>
+<h2>4. Consent and choices</h2><p>The UMP SDK updates consent information and presents required forms and privacy options. Ad SDK initialization and requests are gated by UMP permission. Consent processing can involve app and SDK identifiers and versions, device model, OS, language, screen information and saved choices. Mobile Ads can process advertising identifiers. The proposed update sets consent and advertising protection signals based on the selected age range. When required, Privacy Options is available in the app menu. Refusing or changing choices does not necessarily stop all measurement, security or compliance processing. Android advertising ID controls do not erase all identifiers or previously stored data. See <a href='https://developers.google.com/admob/android/privacy'>UMP information</a> and <a href='https://myadcenter.google.com/'>Google ad choices</a>.</p>
+<h2>Update notices (proposed update)</h2><p>The production update check uses the Google Play update API. Google describes the processing of device metadata, app version and installed modules and asset packs to determine update availability and expected size. Google describes encryption, no transfer to third parties for this feature, and deletion after a fixed retention period. The app does not download or install updates automatically; selecting Update opens the Play Store or its web page. See <a href="https://developer.android.com/guide/playcore/in-app-updates">Google Play update data guidance</a>.</p>
+<h2>5. Third parties and international processing</h2><p>Google and advertising technology providers may process technical data for ads, consent and, for Google Play, update checks under their own roles and policies. No separate developer analytics server, standalone Firebase Analytics or Crashlytics, or third-party mediation SDK was identified in the reviewed code. Partner settings may differ. Processing may occur outside Korea; exact recipients, legal basis, countries, timing, methods and retention depend on actual contracts and configuration and require confirmation. See <a href='https://policies.google.com/privacy'>Google privacy policy</a> and <a href='https://policies.google.com/technologies/partner-sites'>partner services information</a>.</p>
 <h2>6. Score sharing</h2><p>On request, the app passes score text to Android's share sheet; users select the destination, whose own policies apply. The app does not read contacts or automatically send messages. Closing the share sheet does not prove delivery. Version 1.8.4 does not include a download link in shared score text.</p>
-<h2>7. Retention and deletion</h2><p>Local data remains until overwritten or removed. Starting a new game does not remove all records and settings. Android's app storage settings allow local data deletion; uninstall generally removes local data. Android backup is enabled and device or system backups may restore records; local deletion does not guarantee immediate deletion of backup copies. The app cannot directly access or erase data held by Google or advertising partners. Changing consent or resetting the ad ID does not erase server data. External data retention and deletion depend on applicable policies, contracts and law. Exact provider retention periods have not been established.</p>
+<h2>7. Retention and deletion</h2><p>Local data remains until overwritten or removed. Starting a new game does not remove all records and settings. Android's app storage settings allow local data deletion; uninstall generally removes local data. Android backup is enabled and device or system backups may restore records. The proposed update stores the selected age range separately in a no-backup directory; local deletion does not guarantee immediate deletion of backup copies. The app cannot directly access or erase data held by Google or advertising partners. Changing consent or resetting the ad ID does not erase server data. External data retention and deletion depend on applicable policies, contracts and law. Exact provider retention periods have not been established.</p>
 <h2>8. Security</h2><p>Google's advertising disclosure describes TLS transmission; UMP consent requests use HTTPS. The app has no plain-text upload of game saves to a developer server. Transport encryption is not a guarantee of encryption at rest, end-to-end encryption or absence of risk.</p>
-<h2>9. Age</h2><p>The intended audience is ages 13–15, 16–17 and adults. Children under 13 are not the intended audience. The age of valid privacy consent varies by jurisdiction. This app does not provide automatic age verification or parental consent controls; relevant child and teen protections must be assessed separately.</p>
+<h2>9. Age</h2><p>The intended audience is ages 13–15, 16–17 and adults. Children under 13 are not the intended audience. The age of valid privacy consent varies by jurisdiction. The proposed update allows users to select an age range or decline to answer and change it in the menu. It does not request a date of birth or identity document. The selected range is stored in a no-backup directory on the device; corresponding protective signals are set in the advertising and consent SDKs. Stricter protections are used for minors and unknown ages; ad delivery depends on consent status and applicable policies. This is not identity or age verification or a parental consent mechanism.</p>
 <h2>10. Privacy rights</h2><p>Contact <a href='mailto:groovydrop.dev@gmail.com'>groovydrop.dev@gmail.com</a> for privacy inquiries and requests to exercise applicable rights. Email sends the sender's address and message to the email provider and recipient; do not send unnecessary sensitive information. External services may require their own procedures. Contact availability does not guarantee deletion of external data. Applicable response deadlines, operator details and retention must be confirmed.</p>
 <h2>11. Changes and hosting</h2><p>This notice may change when features, advertising or data practices change; material changes are communicated as required by law. This page has no advertising, external analytics scripts, external fonts or input forms. Hosting-related processing is governed by <a href='https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement'>GitHub's privacy statement</a>.</p></article>
     </main>
