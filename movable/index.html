@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ko">
+<html lang="ko" data-product="MOVABLE! | Groovy Drop">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -10,7 +10,7 @@
     <meta name="referrer" content="no-referrer" />
     <meta
       http-equiv="Content-Security-Policy"
-      content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"
+      content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"
     />
     <meta
       name="description"
@@ -172,19 +172,21 @@
           display: none;
         }
       }
-    </style>
+    
+.langrow{display:flex;justify-content:flex-end;margin-bottom:24px}.langrow label{display:flex;align-items:center;justify-content:flex-end;gap:8px;flex-wrap:wrap;max-width:100%}.langrow select{font:inherit;padding:7px 12px;border:1px solid var(--language-border,#cad5e1);border-radius:9px;background:var(--language-bg,#fff);color:var(--language-fg,#172336);max-width:100%;min-width:0;min-height:44px}.langrow select:focus-visible{outline:2px solid currentColor;outline-offset:3px}[hidden]{display:none!important}.language-enhanced .language-fallback,.language-enhanced .language-duplicate-title{display:none!important}@media(max-width:650px){.langrow{margin-bottom:18px}}@media print{.langrow{display:none!important}}
+</style>
   </head>
   <body>
-    <a class="skip" href="#policy">본문으로 이동</a>
+    <a class="skip" href="#policy" data-language-only="ko">본문으로 이동</a><a class="skip" href="#english" lang="en" data-language-only="en">Skip to content</a>
     <header>
       <div class="wrap">
-        <p class="brand">MOVABLE! · GROOVY DROP</p>
-        <h1>개인정보처리방침</h1>
-        <p class="meta">무버블! · Android · 1.8.5 반영 · 2026-12-12 개정</p>
+        <div class="langrow" hidden><label for="language"><span id="lang-label">언어</span> <select id="language" aria-label="언어"><option value="ko" lang="ko">🇰🇷 한국어</option><option value="en" lang="en">🌐 English</option></select></label></div><p class="brand">MOVABLE! · GROOVY DROP</p>
+        <div data-language-only="ko"><h1>개인정보처리방침</h1>
+        <p class="meta">무버블! · Android · 1.8.5 반영 · 2026-12-12 개정</p></div><div data-language-only="en" lang="en" hidden><h1>Privacy Policy</h1><p class="meta">MOVABLE! · Android · 1.8.5 · Revised 12 December 2026</p></div>
       </div>
     </header>
-    <main class="wrap"><p><a href="#policy">한국어</a> · <a href="#english" lang="en">English</a></p>
-      <nav aria-label="방침 목차">
+    <main class="wrap"><p class="language-fallback"><a href="#policy">한국어</a> · <a href="#english" lang="en">English</a></p>
+      <nav aria-label="방침 목차" data-language-only="ko">
         <strong>목차</strong>
         <ul>
           <li><a href="#section-1">1. 앱과 문의처</a></li>
@@ -203,7 +205,7 @@
           <li><a href="#section-11">11. 방침 변경과 이 웹페이지</a></li>
         </ul>
       </nav>
-      <article id="policy" aria-label="개인정보처리방침 본문">
+      <article id="policy" lang="ko" data-language-panel="ko" aria-label="개인정보처리방침 본문">
         <p>
           GROOVY DROP은 MOVABLE! (무버블!) 이용자의 개인정보를 존중합니다. 이
           방침은 현재 확인한 Android 앱의 기능과 Google 광고·동의 SDK 구성을
@@ -424,7 +426,7 @@
             >GitHub 개인정보처리방침</a
           >이 적용됩니다.
         </p>
-      </article><article id="english" lang="en"><p><a href="#policy" lang="ko">한국어</a> · English</p><h1>MOVABLE! Privacy Policy</h1><p>Revised 12 December 2026; effective upon publication. This policy distinguishes released version 1.8.5 from earlier version 1.8.4; new features apply when the relevant version is installed.</p><h2>1. App and contact</h2><p>MOVABLE! (com.groovydrop.movable) is an Android block puzzle operated under the GROOVY DROP business and developer name. The GROOVY DROP owner is responsible for privacy inquiries. It has no in-app account creation, login or developer-hosted leaderboard. Contact: <a href='mailto:groovydrop.dev@gmail.com'>groovydrop.dev@gmail.com</a>.</p>
+      </article><article id="english" lang="en" data-language-panel="en"><p class="language-fallback"><a href="#policy" lang="ko">한국어</a> · English</p><h1 class="language-duplicate-title">MOVABLE! Privacy Policy</h1><p>Revised 12 December 2026; effective upon publication. This policy distinguishes released version 1.8.5 from earlier version 1.8.4; new features apply when the relevant version is installed.</p><h2>1. App and contact</h2><p>MOVABLE! (com.groovydrop.movable) is an Android block puzzle operated under the GROOVY DROP business and developer name. The GROOVY DROP owner is responsible for privacy inquiries. It has no in-app account creation, login or developer-hosted leaderboard. Contact: <a href='mailto:groovydrop.dev@gmail.com'>groovydrop.dev@gmail.com</a>.</p>
 <h2>2. Local game data</h2><p>The app stores the board, pieces, scores, combos, Move credits, theme, continuation and reward state, tutorial progress, ad frequency, audio, vibration, handedness and effects settings locally to restore play, maintain preferences and prevent duplicate rewards. It uses WebView localStorage and Android SharedPreferences for reward identifiers; native reward receipts are removed after acknowledged application. Game saves are not uploaded to a developer server or synchronized across accounts.</p>
 <h2>3. Advertising data</h2><p>The production release uses live advertising IDs; development and QA builds use Google test IDs. Earlier version 1.8.4 uses Google Mobile Ads SDK 24.7.0; version 1.8.5 (versionCode 25) includes Google Mobile Ads SDK 25.5.0 and UMP SDK 4.0.0. The SDK serves banners, interstitials and optional rewarded continues. Google may process IP-derived approximate location, app and ad interactions, crash logs and other diagnostics, device identifiers such as advertising ID and App Set ID, and, where applicable, user identifiers related to accounts signed in on the device (distinct from an app account) for advertising, measurement, analytics, fraud prevention and security. Actual processing depends on SDK, device, consent and partners. The app does not attach the entire game board, scores or settings to ad requests. Interstitials may be preloaded; no displayed ad does not mean no SDK processing. See <a href='https://developers.google.com/admob/android/privacy/play-data-disclosure'>Google's SDK disclosure</a>, which describes 25.5.0 rather than establishing all details of 24.7.0.</p>
 <h2>4. Consent and choices</h2><p>The UMP SDK updates consent information and presents required forms and privacy options. Ad SDK initialization and requests are gated by UMP permission. Consent processing can involve app and SDK identifiers and versions, device model, OS, language, screen information and saved choices. Mobile Ads can process advertising identifiers. Version 1.8.5 sets consent and advertising protection signals based on the selected age range. Google and advertising technology partners may use app and ad interactions and device identifiers to personalize ads, subject to settings. When required, Privacy Options is available in the app menu. Refusing or changing choices does not necessarily stop all measurement, security or compliance processing. Android advertising ID controls do not erase all identifiers or previously stored data. See <a href='https://developers.google.com/admob/android/privacy'>UMP information</a> and <a href='https://myadcenter.google.com/'>Google ad choices</a>.</p>
@@ -438,9 +440,9 @@
 <h2>11. Changes and hosting</h2><p>This notice may change when features, advertising or data practices change; material changes are communicated as required by law. This page has no advertising, external analytics scripts, external fonts or input forms. Hosting-related processing is governed by <a href='https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement'>GitHub's privacy statement</a>.</p></article>
     </main>
     <footer class="wrap">
-      개인정보 문의:
+      <span data-language-only="ko">개인정보 문의:</span><span data-language-only="en" lang="en" hidden>Privacy contact:</span>
       <a href="mailto:groovydrop.dev@gmail.com">groovydrop.dev@gmail.com</a
       ><br />MOVABLE! · GROOVY DROP
     </footer>
-  </body>
+  <script src="../language.js"></script></body>
 </html>
